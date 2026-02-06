@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alke Wallet - Depósito</title>
+  <!-- Bootstrap v5.0.2 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Estilos generales -->
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- Encabezado con Bootstrap -->
+  <header class="bg-info text-center py-4">
+    <h1 class="fw-bold">Depósito</h1>
+  </header>
+
+  <!-- Contenedor principal -->
+  <main class="container mt-3">
+    <section class="row justify-content-center">
+      <!-- Caja con sombra y bordes redondeados -->
+      <form id="formulario" class="col-md-6 bg-light p-4 rounded shadow">
+        
+        <!-- Datos del cliente -->
+        <div id="datos-cliente" class="mb-3">
+          <p class="fw-bold">Claudio Lara</p>
+          <p>Cuenta Corriente</p>
+          <p>Saldo: $50.000</p>
+        </div>
+
+        <!-- Campo de depósito -->
+        <div class="mb-3">
+          <label for="deposito" class="form-label">Monto a depositar:</label>
+          <input type="number" id="deposito" name="deposito" class="form-control" required min="1" value="50000">
+        </div>
+
+        <!-- Botón de acción -->
+        <div class="d-grid">
+          <input type="submit" id="btnDeposito" value="Realizar depósito" class="btn btn-success">
+        </div>
+
+        <!-- Retorno al menú -->
+        <div id="retorno-menu" class="text-center mt-3">
+          <a href="menu.html" class="text-decoration-none text-primary fw-bold">Volver al menú principal</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script específico -->
+  <script src="../js/deposit.js"></script>
+</body>
+</html>

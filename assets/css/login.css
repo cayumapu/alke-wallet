@@ -1,0 +1,74 @@
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #0B0F19;
+      /* fondo oscuro elegante */
+      color: #E5E7EB;
+      /* texto claro */
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header h1 {
+      font-weight: 700;
+      font-size: 24px;
+      color: #E5E7EB;
+    }
+
+    form {
+      width: 100%;
+      max-width: 360px;
+      background: linear-gradient(180deg, #111827, #020617);
+      padding: 24px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    label {
+      font-size: 14px;
+      color: #9CA3AF;
+    }
+
+    input.form-control-sm {
+      font-size: 0.9rem;
+      padding: 0.4rem 0.6rem;
+      border-radius: 8px;
+    }
+
+    .btn-modern {
+      background: linear-gradient(90deg, #38BDF8, #6366F1);
+      color: #020617;
+      font-weight: 600;
+      border-radius: 12px;
+      padding: 10px;
+      text-decoration: none;
+      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .btn-modern:hover {
+      transform: translateY(-2px);
+    }
+
+    .registro a {
+      color: #38BDF8;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .botonera {
+      display: flex;
+      justify-content: center;
+      /* centra horizontalmente los botones*/
+      gap: 20px;
+      /* espacio entre los botones */
+      margin-top: 20px;
+    }
+

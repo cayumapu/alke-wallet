@@ -1,0 +1,44 @@
+/* Estilos exclusivos de index.html */
+header {
+  background-color: aqua;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: xx-large;
+  font-weight: bolder;
+  margin-top: 2rem;
+
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #111827; /* gris oscuro, no negro puro */
+  background-color: #F9FAFB;
+}
+
+
+section {
+  text-align: center;
+  /* centrar */
+  margin-top: 2rem;
+  /* separarlo de titulo */
+}
+
+section a {
+  color: #007bff;
+
+  font-size: 1rem;
+}
+
+/* Aplica Inter a todo el sitio */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0B0F19; /* opcional: fondo oscuro */
+  color: #E5E7EB;            /* opcional: texto claro */
+  margin: 0;
+  padding: 0;
+}
